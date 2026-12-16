@@ -1,0 +1,48 @@
+{
+  "reviewedAt": "2026-12-16T17:51:43.447615+00:00",
+  "sourceActs": 36,
+  "individualScopedRightsEditionAndRepeatedWordingReviewPassed": true,
+  "licence": "Open Government Licence v3.0",
+  "licenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "positiveOfficialGrantEvidence": {
+    "refreshedPolicySHA256": "6b6ca97a326ecdaf868743811f728cc755613a664dbe463f2d583b362351b506",
+    "reviewedPriorOfficialPolicy": ".tools\\world-law-uk-20261217-reuse-recon\\reuse-and-access-review.json",
+    "exactOfficialPolicyEntitiesUnchanged": 7
+  },
+  "publicDomainClaimed": false,
+  "absenceOfDCRightsUsedAsLicenceProof": false,
+  "requiredAttribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: legislation.gov.uk; Statute Law Database. © Crown copyright and database right. Include actual source edition links, formatting/omission notices and no official endorsement.",
+  "allFortyReferenceContextsRead": true,
+  "referenceContextDisposition": {
+    "act34FourLandAccessPermissionClauses": "Permissions for statutory entry/conservation on Crown land, not publication restrictions.",
+    "act21OneTribunalAppealPermission": "Statutory appeal requirement, not a source licence.",
+    "act18TwentyFiveIPAndAIPolicyReferences": "Statutory definitions, reporting duties and references to Copyright and AI Consultation Paper CP1205 and responses. No consultation paper, responses, AI training works or private data imported. No permission to reuse outside copyright works inferred.",
+    "act14TwoCopyrightTransferClauses": "Legislative amendments concerning assignment of copyright in standards/qualification plans. Underlying plans and standards are not imported.",
+    "act10OneCourtAndAct4OneTribunalPermission": "Statutory litigation/arbitration duties; not source reproduction licences.",
+    "act8SixOECDReferences": "Statutory references to the Crypto-Asset Reporting Framework and published Pillar Two guidance. No independent OECD framework/report/commentary imported or claimed licensed."
+  },
+  "sourceEditionScope": "All36 captures are date-specific revised editions at the recorded official DocumentURI. This does not certify full commencement or current legal force. Future changed normative editions must be separate; preserve existing history.",
+  "quotedEUStyleStructure": "Four EUChapter/EUSection wrappers occur inside UK Act2025/18 amendments, not separate imported EU-law documents. Preserve within owning UK sections. Outside EU regulations were not fetched or assigned blanket clearance.",
+  "retainedVocabularyReviewSHA256": "b89d76a7c29fec5667713bab392612cebf71f0c02ba5d28dc799f6e0524d9f8e",
+  "repeatedWordingScopeReview": {
+    "groups": 3,
+    "newContexts": 4,
+    "disposition": [
+      "UK2025/20 section14 defines that Act territorial extent. Same sentence in2026 Acts is a separate legal context.",
+      "UK2025/18 sections26 and54 introduce distinct defined-term tables for Part1 customer/business data andPart2 digital verification services. Preserve both contexts; omitted tables require prominent partial-text notices.",
+      "UK2025/8 section86 introduces abbreviations for that Act. Same table-introduction sentence in FinanceAct2026 belongs to a different Act."
+    ],
+    "distinctWithinBatchWordings": 1376,
+    "newHashesRelativeToSameRenderer2026": 1374,
+    "globalUniquenessAcrossDifferentRenderersCertified": false
+  },
+  "emptyMediaOnlySourcesNotStandaloneBodyPages": [
+    "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/10",
+    "http://www.legislation.gov.uk/id/ukpga/2025/21/schedule/11",
+    "http://www.legislation.gov.uk/id/ukpga/2025/19/schedule"
+  ],
+  "newSubstantiveSourceContextsForCandidate": 1377,
+  "fullCandidateHTMLAndNumericDisplayAndAllPublicEntityValidationPending": true,
+  "oldOriginalOrHistoricalPagesModified": false,
+  "newPublicPages": 0
+}
