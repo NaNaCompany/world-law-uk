@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nanalab.kr/world-law-uk/sitemap.xml

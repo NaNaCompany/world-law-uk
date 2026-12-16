@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "sourceFamily": "UK-CLML",
+  "country": "GB",
+  "sourceActs": 30,
+  "sourceBodyPages": 1491,
+  "nativeProjectionAndActualHTMLReplay": {
+    "passed": true,
+    "sourceXMLHTMLHashPairs": 30,
+    "counts": {
+      "documents": 1491,
+      "retainedLeaves": 330766,
+      "omissions": 3459
+    },
+    "HTMLPages": 1527,
+    "allHTMLFourPublisherAndNoscriptAndLocalPrivacyGuards": true,
+    "allLocalLinksAndCanonicalsAndSitemap": true,
+    "allActualBodyLeavesAndSourceAttributesReplayed": true,
+    "allOutsideUnitStructuralHeadingsReplayed": true,
+    "corruptionsRejected": {
+      "changed-actual-public-source-leaf": 1491,
+      "invented-source-extent": 1491
+    },
+    "deterministicBuild": true,
+    "bytes": 162108920,
+    "largestFileBytes": 25911203,
+    "published": false,
+    "officialNormativeStreamDiagnosticRemainsSeparate": true,
+    "sourceAttributeDisplayCSSReplayed": true,
+    "validatorSHA256": "768ebdce1be46d6820c092ad5aaa3ab1f29c800a786b6959e08a654e458a6a08"
+  },
+  "rightsEditionScope": {
+    "reviewedAt": "2026-12-16T17:03:51.623680+00:00",
+    "rightsContextInventorySHA256": "a7228bf80e34c427ebcfac0c2be434cc61f3d2a7085a554c35cf20c333aa5740",
+    "reviewedContexts": {
+      "statutoryIPDefinitionsAndProtectionsAct29": 9,
+      "courtOrOfficerPermissionNotCopyrightAct20": 9,
+      "referencesToExternalIASAndOECDWorksNotImportedAct11": 25,
+      "treatyDefinitionsAndReferencesNotIndependentTreatyReproductionAct6": 7
+    },
+    "positiveLicence": "Open Government Licence v3.0; official scoped reuse review pins retained privately",
+    "publicDomain": false,
+    "conditionalThirdPartyContributorsFound": false,
+    "withinBatchSameWordingGroups": [
+      {
+        "sha256": "0687c1e309d3687d75645984d70a23a4d619cc07fb41f5a56b39271bca1ec6c9",
+        "contexts": [
+          {
+            "id": "gb-ukpga-2026-29-section-30-4b679e07c0ad",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/29/section/30",
+            "actNumber": 29,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "4b679e07c0ad49df9aab2557633132b14788568cdb9398bad59d1fc964d27e3e",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[3]/P1group[4]/P1[1]"
+          },
+          {
+            "id": "gb-ukpga-2026-8-section-5-00cb2e1724f6",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/8/section/5",
+            "actNumber": 8,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "00cb2e1724f67dd524300b820eb01436485db8ab2aa1bf3d431597ca66d6f2b0",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[5]/P1[1]"
+          }
+        ]
+      },
+      {
+        "sha256": "1e2ace47ed283bc79ffec108faea0ef56d9a92aea5176b74665224416711a06c",
+        "contexts": [
+          {
+            "id": "gb-ukpga-2026-27-section-62-333adc56d23c",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/27/section/62",
+            "actNumber": 27,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "333adc56d23c8e621d05bbfaace190d4d163d23073df27f777270e7f09744471",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[4]/P1group[2]/P1[1]"
+          },
+          {
+            "id": "gb-ukpga-2026-9-section-18-4f6b9d6c6ca0",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/9/section/18",
+            "actNumber": 9,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "4f6b9d6c6ca0605e27be5afabc20fe75c8b1b13c0a67a2b029aef9e98b552fc3",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Pblock[8]/P1group[4]/P1[1]"
+          }
+        ]
+      },
+      {
+        "sha256": "c05fff66ce3cc6ab363a86667c0c9ad50c5fe25e5feaac890c481aca5e1439bc",
+        "contexts": [
+          {
+            "id": "gb-ukpga-2026-22-section-20-1f72dcfafd21",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/22/section/20",
+            "actNumber": 22,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "1f72dcfafd21cb4d4799f33a1a62221dfb55de436d8fd4dbd076cebad0a61623",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[2]/Chapter[1]/P1group[10]/P1[1]"
+          },
+          {
+            "id": "gb-ukpga-2026-22-section-35-1f72dcfafd21",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/22/section/35",
+            "actNumber": 22,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "1f72dcfafd21cb4d4799f33a1a62221dfb55de436d8fd4dbd076cebad0a61623",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[2]/Chapter[2]/Pblock[5]/P1group[2]/P1[1]"
+          },
+          {
+            "id": "gb-ukpga-2026-22-section-47-1f72dcfafd21",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/22/section/47",
+            "actNumber": 22,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "1f72dcfafd21cb4d4799f33a1a62221dfb55de436d8fd4dbd076cebad0a61623",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[2]/Chapter[4]/P1group[6]/P1[1]"
+          },
+          {
+            "id": "gb-ukpga-2026-22-section-56-1f72dcfafd21",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/22/section/56",
+            "actNumber": 22,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "1f72dcfafd21cb4d4799f33a1a62221dfb55de436d8fd4dbd076cebad0a61623",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[2]/Chapter[6]/P1group[7]/P1[1]"
+          }
+        ]
+      },
+      {
+        "sha256": "441a19facdeff4956657324e9430039f57af07b5ff0b12168d4b711f75cd0f8a",
+        "contexts": [
+          {
+            "id": "gb-ukpga-2026-18-section-51-36ee49888d18",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/18/section/51",
+            "actNumber": 18,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "36ee49888d1803774ed5d90d78c4ee50cff44364f1969e7de9a9c413d3af8cda",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[19]/P1group[2]/P1[1]"
+          },
+          {
+            "id": "gb-ukpga-2026-18-section-117-36ee49888d18",
+            "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2026/18/section/117",
+            "actNumber": 18,
+            "kind": "section",
+            "sourceWholeXMLSHA256": "36ee49888d1803774ed5d90d78c4ee50cff44364f1969e7de9a9c413d3af8cda",
+            "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[5]/Pblock[8]/P1group[2]/P1[1]"
+          }
+        ]
+      }
+    ],
+    "sameWordingDisposition": "Preserve distinct Act/chapter/Part source identities. Commencement dates depend on different Acts; pension Crown application applies to different Chapters; nicotine definitions apply to different Parts. Count identical wording once within this batch only. No global cross-renderer wording uniqueness claim.",
+    "sourceEditionKinds": {
+      "original-as-enacted": 2,
+      "revised-date-specific": 28
+    },
+    "commencementOrCurrentLegalForceCertified": false,
+    "priorGBHistoricalRecordsUnchanged": [
+      {
+        "catalog": "catalog.json",
+        "id": "uk-data-protection-act-2018",
+        "title": "Data Protection Act 2018",
+        "sourcePage": "https://www.legislation.gov.uk/ukpga/2018/12/contents",
+        "versionLabel": "2018 c.12 — original enacted PDF; later amendments are not consolidated"
+      },
+      {
+        "catalog": "catalog.json",
+        "id": "uk-freedom-information-act-2000",
+        "title": "Freedom of Information Act 2000",
+        "sourcePage": "https://www.legislation.gov.uk/ukpga/2000/36/contents",
+        "versionLabel": "2000 c.36 — original enacted PDF; later amendments are not consolidated"
+      }
+    ],
+    "mediaOnlyHold": "gb-ukpga-2026-25-schedule-bfe6071031eb",
+    "PDFOnlyAct31Held": true,
+    "independentNormativeWordAndPunctuationComparison": {
+      "sourcePairs": 30,
+      "equal": 30,
+      "evidenceSHA256": "2c46bbe1b252b8a579eb6187786241acd78b12ed5a54ca16e66c42e6585c97d9"
+    },
+    "rawLeafStructureAndAttributesReplay": {
+      "sourceUnits": 1492,
+      "retainedLeaves": 330834,
+      "corruptionsRejected": 8352,
+      "evidenceSHA256": "04748a9ce3132b4ba4d49719511604c50955ec74b9d38fe064dafdb9f03eaec4"
+    },
+    "displayAndFullCandidateNativeValidationStillRequired": true,
+    "publicPagesPublished": 0
+  },
+  "officialWholeActWordAndPunctuationDiagnosticSHA256": "2c46bbe1b252b8a579eb6187786241acd78b12ed5a54ca16e66c42e6585c97d9",
+  "sourceUnitHTMLBoundaryIndividuallyCertified": false,
+  "fullSourceXMLRetainedLeafAttributesAndSourceBodyOrderIndividuallyReplayed": true,
+  "sourceRightsEditionScopeExclusionsClearlyDisclosed": true,
+  "officialWholeActIndependentComparisonScope": "Normative words and punctuation; exact source-bound publisher formatting/media-owned mappings. Headers and numbers separately preserved directly from source XML.",
+  "publicationOrIndexingClaimed": false
+}
