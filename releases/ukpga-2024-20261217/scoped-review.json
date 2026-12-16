@@ -1,0 +1,75 @@
+{
+  "reviewedAt": "2026-12-16T19:01:17.936854+00:00",
+  "sourceActs": 25,
+  "sourceActsWithSubstantivePages": 24,
+  "individualScopedRightsEditionAndRepeatedWordingReviewPassed": true,
+  "licence": "Open Government Licence v3.0",
+  "licenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "positiveOfficialGrantEvidence": {
+    "refreshedPolicySHA256": "44b26bd5830ede83ba441898ecf077f1b781b2c08d50f4067cd2452d00b134fe",
+    "reviewedPriorOfficialPolicy": ".tools\\world-law-uk-20261217-reuse-recon\\reuse-and-access-review.json",
+    "exactOfficialPolicyEntitiesUnchanged": 7
+  },
+  "publicDomainClaimed": false,
+  "absenceOfDCRightsUsedAsLicenceProof": false,
+  "requiredAttribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: legislation.gov.uk; Statute Law Database. © Crown copyright and database right. Retain actual source edition links, modification and positional omission notices, and no official endorsement.",
+  "all39ReferenceContextsRead": true,
+  "referenceContextDisposition": {
+    "act22TribunalPermission": "Statutory permission to amend a leasehold notice, not a reproduction restriction.",
+    "act13ConsumerCompetitionAndIPReferences": "Court and Tribunal permission for appeals/defences/enforcement, statutory product trade-mark definitions and legislative amendments to copyright/trade-mark enactments. No third-party works or private logos imported.",
+    "act9NoticeConfidentiality": "Statutory non-disclosure duty for notices, not a licence restriction on this published Act text. No confidential notice or personal data imported.",
+    "act6IPAndPerformersRights": "Statutory amendments concerning geographical indications, trade-mark registration and performers rights. No underlying performances, protected names artwork or external works imported.",
+    "act3IPTaxAndCourtPermission": "Tax definitions of creation/management of intellectual property and statutory court permission for insolvency applications, not source republication conditions.",
+    "act3SixOECDReferences": "References defining OECD tax-model and country-reporting guidance, including legislative authorisation for related regulations. No OECD guidance, model, commentary or report independently imported or claimed covered by OGL."
+  },
+  "sourceEditionScope": "All25 captures are date-specific revised source editions at their exact official DocumentURI. Commencement, current legal force and national completeness are not certified. Any later changed text is a separate edition; existing history is preserved.",
+  "repeatedWordingScopeReview": {
+    "groups": 5,
+    "newContexts": 9,
+    "dispositions": [
+      "Act13 sections223 and281 are separate interpretation indexes for different Parts/Chapters; retain surrounding statutory text and omit index tables positionally.",
+      "Act13 sections243 and276 apply the Crown in distinct consumer-protection and subscription-contract contexts; separate source identities remain.",
+      "Act12 andAct3 Finance preliminaries repeat charging/enacting wording in distinct enactments, also seen in2026. Preserve titles, source metadata and enactment identities.",
+      "Act12 section25 andAct3 section38 introduce abbreviations in distinct Finance Acts; older2025/2026 repetitions are separate source contexts. Omitted tables remain clearly disclosed.",
+      "Act7 section9 commencement wording also appears in other Acts; it commences its own Act, so source context is distinct."
+    ],
+    "distinctWithinBatchWordings": 982,
+    "newHashesRelativeToSameRendererPriorYears": 979,
+    "globalUniquenessAcrossDifferentRenderersCertified": false
+  },
+  "emptyMediaOnlyAndRepealedSourcesNotStandaloneBodyPages": [
+    "http://www.legislation.gov.uk/id/ukpga/2024/23/schedule",
+    "http://www.legislation.gov.uk/id/ukpga/2024/13/schedule/15",
+    "http://www.legislation.gov.uk/id/ukpga/2024/13/schedule/16",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/introduction",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/1",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/2",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/3",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/4",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/5",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/6",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/7",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/8",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/9",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/10",
+    "http://www.legislation.gov.uk/id/ukpga/2024/8/section/11",
+    "http://www.legislation.gov.uk/id/ukpga/2024/4/schedule/2"
+  ],
+  "heldSourceDisposition": {
+    "act8": "Official2025-12-02 snapshot marks the entire Act repealed and contains only dots/status placeholders. All12native units remain private holds. Add only one Act overview with exact official links and repeal notice, never12empty body pages. Raw XML/XHTML difference and all12scope holds remain retained rather than reclassified as passed.",
+    "other4Schedules": "Act23 soleSchedule,Act13Schedules15/16,andAct4soleSchedule are table-only. Official links and omission notices only."
+  },
+  "newSubstantiveSourceContextsForCandidate": 986,
+  "allNativePrivateSourceProjectionsReplayed": 1002,
+  "actualPrivateCorruptionCasesRejected": 5832,
+  "comparisonScopedSourceDisplayRules": {
+    "XMLAndOfficialHTMLPairsEqualWithinDiagnosticScope": 24,
+    "repealedSourceHeld": 1,
+    "automaticFormulaListAndAppendTextBindingsSHA256": "9f17d44b2c78bf44bbadd06cbd3fefb1a1ed7d22ecb3df9d48c6a6389cb7ec99",
+    "imageOnlyFormulaAlternativesSourceBound": 32,
+    "rawRendererAndPriorSourceWordsChanged": false
+  },
+  "fullCandidateHTMLNumericDisplayAndPublicEntityValidationPending": true,
+  "oldOriginalOrHistoricalPagesModified": false,
+  "newPublicPages": 0
+}

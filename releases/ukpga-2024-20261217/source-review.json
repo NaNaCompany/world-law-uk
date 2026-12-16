@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "sourceFamily": "UK-CLML",
+  "country": "GB",
+  "sourceYear": 2024,
+  "sourceActs": 25,
+  "sourceActsWithSubstantiveBodies": 24,
+  "sourceBodyPages": 986,
+  "rightsEditionScope": {
+    "publicDomain": false,
+    "positiveLicence": "Open Government Licence v3.0; positive official grant, attribution and individual scoped source review.",
+    "scopedReviewSHA256": "9d9150c206e26f7dacf4c904e0aff1a3c585e985aa60a97eb95dc2550ae334e1"
+  },
+  "repealedAct8AndTableOnlyHoldsRemainExcludedFromBodyPages": true,
+  "fullCandidateValidationPending": false,
+  "publicDeploymentClaimed": false,
+  "actualNativeCandidateValidationSHA256": "d51b4988ee995fa0dbc04ababe6ec5a4c1e692e4748678a673b9b0d8f1b66bbd",
+  "completeCandidateHTMLPages": 3962,
+  "allSourceBodyPages": 3854,
+  "sourceSpecificPinnedRenderersPreserved": true,
+  "oldOriginalBodyAndArchivedMetadataPreserved": true,
+  "sourceWordsAndDigitsNotNormalized": true,
+  "privateProjectionCorruptionsRejected": 5832,
+  "actualPublicCandidateCorruptionsRejected": {
+    "actual-public-source-character-changed": 986,
+    "source-extent-invented": 986,
+    "actual-explicit-number-punctuation-changed": 14
+  },
+  "officialNormativeComparisonSHA256": "9eaff11003a14c23a00f9e9526d3ba33686b79ffab279ee184f03687d9c4228b",
+  "officialComparisonPassedActNumbers": [
+    25,
+    24,
+    23,
+    22,
+    21,
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "officialComparisonHeldActNumbers": [
+    8
+  ],
+  "sourceNumberPunctuationNodes": 7,
+  "sourceSuppressedQuoteAndFormulaNegativeTests": [
+    "d78a925f019aeed74d4807e7e4415642541ba9769b8bf6b0b0406455670a5297",
+    "9f17d44b2c78bf44bbadd06cbd3fefb1a1ed7d22ecb3df9d48c6a6389cb7ec99"
+  ],
+  "outsideNativeTextSlotsAccounted": 1344
+}
